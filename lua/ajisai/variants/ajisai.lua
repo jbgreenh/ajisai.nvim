@@ -1,6 +1,6 @@
 return {
 	-- ui
-	bg = "#344731",
+	bg = "#2b3629",
 	fg = "#fbfaf1",
 	fg_dim = "#c7d3d3",
 	fg_inverse = "#04050E",
