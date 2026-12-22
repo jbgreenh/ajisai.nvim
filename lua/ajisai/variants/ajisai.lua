@@ -1,6 +1,6 @@
 return {
 	-- ui
-	bg = "#2b3629",
+	bg = "#212620",
 	fg = "#fbfaf1",
 	fg_dim = "#c7d3d3",
 	fg_inverse = "#04050E",
@@ -9,7 +9,7 @@ return {
 	search = "#2f6282",
 	search_current = "#3689bb",
 	search_inc = "#d5d1c0",
-	float_bg = "#454438",
+	float_bg = "#344345",
 
 	-- syntax
 	comment = "#bbecb7",
